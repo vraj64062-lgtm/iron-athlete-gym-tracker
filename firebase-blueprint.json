@@ -1,0 +1,72 @@
+{
+  "entities": {
+    "users": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "users/{uid}/exercises": {
+      "title": "User Exercise",
+      "description": "Custom exercise library item",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "muscleGroup": { "type": "string" },
+        "createdAt": { "type": "string" }
+      }
+    },
+    "users/{uid}/workoutDays": {
+      "title": "Workout Day Log",
+      "description": "Log for a specific calendar day (YYYY-MM-DD)",
+      "type": "object",
+      "properties": {
+        "split": { "type": "string" },
+        "status": { "type": "string" },
+        "dailyNotes": { "type": "object" },
+        "exercises": { "type": "array" }
+      }
+    },
+    "users/{uid}/personalRecords": {
+      "title": "Personal Record",
+      "description": "PR stats for an exercise",
+      "type": "object",
+      "properties": {
+        "maxWeight": { "type": "number" },
+        "maxReps": { "type": "number" },
+        "maxVolume": { "type": "number" },
+        "achievedAt": { "type": "string" }
+      }
+    },
+    "users/{uid}/measurements": {
+      "title": "Body Measurement",
+      "description": "Monthly body metrics (YYYY-MM)",
+      "type": "object",
+      "properties": {
+        "bodyWeight": { "type": "number" },
+        "chest": { "type": "number" },
+        "waist": { "type": "number" },
+        "arms": { "type": "number" },
+        "shoulders": { "type": "number" },
+        "thighs": { "type": "number" },
+        "bodyFatPercent": { "type": "number" },
+        "photoUrl": { "type": "string" }
+      }
+    },
+    "users/{uid}/monthlyReports": {
+      "title": "Monthly Progress Report",
+      "description": "Monthly aggregate stats and AI commentary",
+      "type": "object",
+      "properties": {
+        "summaryStats": { "type": "object" },
+        "bodyPartProgress": { "type": "object" },
+        "exerciseProgress": { "type": "array" },
+        "aiInsights": { "type": "string" }
+      }
+    }
+  }
+}

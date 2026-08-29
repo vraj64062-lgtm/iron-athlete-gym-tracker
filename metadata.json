@@ -1,0 +1,6 @@
+{
+  "name": "AI Gym Workout Tracker",
+  "description": "Hardcore AI-powered gym workout tracking app with calendar planning, set/rep/volume logging, PR alerts, body measurements, and monthly AI progress reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
